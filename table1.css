@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+#table1 {
+  font-family: 'Inter', sans-serif;
+  border-collapse: collapse;
+  margin: 50px 20px 50px 275px !important;
+  width: calc(100% - 320px) !important;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  overflow: hidden;
+  float: none !important;
+}
+
+#table1 td, #table1 th {
+  padding: 15px 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+#table1 tr {
+  transition: all 0.2s ease;
+}
+
+#table1 tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+#table1 tr:hover {
+  background-color: #f1f5f9;
+}
+
+#table1 th {
+  text-align: left;
+  background-color: #f1f5f9;
+  color: #334155;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+.button1 {
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.button1:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.edit-btn { background-color: #10b981; }
+.edit-btn:hover { background-color: #059669; }
+
+.del-btn { background-color: #ef4444; }
+.del-btn:hover { background-color: #dc2626; }
